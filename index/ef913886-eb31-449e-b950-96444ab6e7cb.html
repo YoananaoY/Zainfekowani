@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<!-- saved from url=(0164)https://1528130497044266.a.metaaiusercontent.com/html?artifact_uuid=ef913886-eb31-449e-b950-96444ab6e7cb&ext=1796382000&hash=Q5fpDAEFUpTH-5nhuCOaLuVvQTsA&theme=dark -->
+<html lang="pl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style>
+@font-face {
+  font-family: "Optimistic";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Optimistic Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
+}
+:where(html) {
+  font-family: "Optimistic", system-ui, sans-serif;
+}
+:where(code, pre, kbd, samp) {
+  font-family: "Optimistic Mono", ui-monospace, monospace;
+}
+</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZAINFEKOWANI 👾 — HOMEPAGE</title>
+<link href="./css2" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--green:#33ff66;--green2:#00ff41;--dim:#1a7a2e;--bg:#020503}
+body{background:var(--bg);color:var(--green);font-family:'Share Tech Mono',monospace;min-height:100vh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;background:repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 1px,transparent 1px 3px);mix-blend-mode:multiply}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.65) 100%)}
+a{color:var(--green)}
+.wrap{max-width:980px;margin:0 auto;padding:18px 16px 60px;position:relative;z-index:2;text-shadow:0 0 8px rgba(51,255,102,.7)}
+.topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;border:3px solid var(--green);padding:14px 18px;background:rgba(0,20,5,.75);box-shadow:0 0 22px rgba(51,255,102,.35),inset 0 0 30px rgba(51,255,102,.08)}
+.logo-left{font-family:'VT323',monospace;font-size:34px;letter-spacing:4px;line-height:1;border-right:2px solid var(--green);padding-right:16px;white-space:nowrap}
+.logo-left small{display:block;font-size:16px;letter-spacing:2px;opacity:.8}
+h1{font-family:'VT323',monospace;font-size:clamp(48px,9vw,84px);line-height:.85;letter-spacing:2px;text-align:right}
+h1 span{display:block;font-size:clamp(14px,2.5vw,20px);letter-spacing:5px}
+.status{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;border:1px solid var(--dim);padding:8px 12px;margin:12px 0;font-size:13px}
+.nav{display:flex;gap:10px;margin:14px 0}
+.nav button{flex:1;background:#03130a;color:var(--green);border:2px solid var(--green);font-family:inherit;font-size:19px;letter-spacing:2px;padding:13px 10px;cursor:pointer;text-shadow:0 0 8px rgba(51,255,102,.8)}
+.nav button:hover{background:var(--green);color:#000}
+.nav button.active{background:var(--green);color:#000;box-shadow:0 0 18px rgba(51,255,102,.8)}
+.panel{display:none;border:2px solid var(--green);background:rgba(0,15,4,.82);padding:22px;box-shadow:0 0 22px rgba(51,255,102,.25)}
+.panel.active{display:block;animation:flick .25s}
+@keyframes flick{0%{opacity:.2}50%{opacity:1}100%{opacity:1}}
+h2{font-family:'VT323',monospace;font-size:36px;letter-spacing:2px;margin:6px 0 12px;border-bottom:1px dashed var(--green);padding-bottom:6px}
+h3{font-family:'VT323',monospace;font-size:26px;margin:22px 0 8px;color:var(--green2)}
+p,li{font-size:16px;line-height:1.65}
+.type{min-height:72px;font-size:19px}
+.cursor{display:inline-block;width:11px;height:20px;background:var(--green);vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.ep{border:1px solid var(--dim);padding:14px;margin:10px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;background:rgba(0,30,10,.4)}
+.ep b{font-size:18px}
+.ep small{opacity:.85}
+.btn{display:inline-block;background:var(--green);color:#000;border:none;font-family:inherit;font-weight:bold;padding:10px 14px;cursor:pointer;text-decoration:none;font-size:15px;letter-spacing:1px}
+.btn:hover{filter:brightness(1.15)}
+.btn.ghost{background:transparent;color:var(--green);border:1px solid var(--green)}
+.platforms{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.terminal{margin-top:22px;border:1px solid var(--green);background:#000;padding:14px}
+#out{height:170px;overflow:auto;font-size:14px;line-height:1.6;white-space:pre-wrap}
+#cmdline{display:flex;gap:8px;margin-top:10px;border-top:1px dashed var(--dim);padding-top:10px}
+#cmdline input{flex:1;background:transparent;border:none;outline:none;color:var(--green);font-family:inherit;font-size:17px}
+.placeholder{color:#7dff9a;background:rgba(51,255,102,.12);padding:2px 6px;border:1px dashed var(--green)}
+.field{margin:12px 0}
+.field label{display:block;font-size:13px;letter-spacing:2px;margin-bottom:6px;opacity:.9}
+.field input,.field textarea{width:100%;background:#000;color:var(--green);border:1px solid var(--green);font-family:inherit;padding:12px;font-size:16px;outline:none}
+.field textarea{min-height:120px;resize:vertical}
+.profile{border:1px solid var(--dim);padding:16px;line-height:2}
+.footer{text-align:center;margin-top:20px;font-size:13px;opacity:.75;letter-spacing:1px}
+@media(max-width:640px){.topbar{flex-direction:column}.logo-left{border-right:none;border-bottom:2px solid var(--green);padding-right:0;padding-bottom:10px}h1{text-align:left}.nav{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <div class="logo-left">HOMEPAGE<small>ZAINFEKOWANI OS</small></div>
+    <h1>ZAINFEKOWANI 👾<span>// SYGNAŁ ZNALEZIONY //</span></h1>
+  </header>
+  <div class="status"><span>ZAINFEKOWANI OS v1.0</span><span>SYGNAŁ: STABILNY</span><span>SEKTOR: PODCAST</span><span id="clock">12:27:19</span></div>
+  <nav class="nav">
+    <button id="b-home" class="active" onclick="show('home')">▶ GŁÓWNA</button>
+    <button id="b-contact" onclick="show('contact')">▶ KONTAKT</button>
+  </nav>
+
+  <!-- GŁÓWNA -->
+  <section id="home" class="panel active">
+    <h2>&gt;&gt; WITAJ, WĘDROWCZE...</h2>
+    <div class="type"><span id="typed">Znalazłeś sygnał. Podcast ZAINFEKOWANI nadaje... Usadow się, podgłośnij i daj się zainfekować. Nie ma odwrotu.</span><span class="cursor"></span></div>
+    <h3>// O PODCAŚCIE</h3>
+    <p><span class="placeholder">[TU WPISZ OPIS PODCASTU]</span></p>
+    <p style="margin-top:10px">Podcast o tym, co nas naprawdę infekuje — pomysłami, historiami, popkulturą i ludźmi. Bez filtrów. Bez antidotum.</p>
+
+    <h3>// OSTATNIE TRANSMISJE</h3>
+    <div class="ep"><div><b>ODC. 001 — [TYTUŁ ODCINKA]</b><br><small>Czas: [00:00] • Status: NADANE</small></div><button class="btn" onclick="play('ODC. 001')">▶ ODTWÓRZ</button></div>
+    <div class="ep"><div><b>ODC. 002 — [TYTUŁ ODCINKA]</b><br><small>Czas: [00:00] • Status: NADANE</small></div><button class="btn" onclick="play('ODC. 002')">▶ ODTWÓRZ</button></div>
+    <div class="ep"><div><b>ODC. 003 — [TYTUŁ ODCINKA]</b><br><small>Czas: [00:00] • Status: NADANE</small></div><button class="btn" onclick="play('ODC. 003')">▶ ODTWÓRZ</button></div>
+
+    <h3>// GDZIE SŁUCHAĆ</h3>
+    <div class="platforms">
+      <a class="btn" href="https://1528130497044266.a.metaaiusercontent.com/html?artifact_uuid=ef913886-eb31-449e-b950-96444ab6e7cb&amp;ext=1796382000&amp;hash=Q5fpDAEFUpTH-5nhuCOaLuVvQTsA&amp;theme=dark#" onclick="return false">♫ SPOTIFY</a>
+      <a class="btn ghost" href="https://1528130497044266.a.metaaiusercontent.com/html?artifact_uuid=ef913886-eb31-449e-b950-96444ab6e7cb&amp;ext=1796382000&amp;hash=Q5fpDAEFUpTH-5nhuCOaLuVvQTsA&amp;theme=dark#" onclick="return false"> APPLE PODCASTS</a>
+      <a class="btn ghost" href="https://1528130497044266.a.metaaiusercontent.com/html?artifact_uuid=ef913886-eb31-449e-b950-96444ab6e7cb&amp;ext=1796382000&amp;hash=Q5fpDAEFUpTH-5nhuCOaLuVvQTsA&amp;theme=dark#" onclick="return false">▶ YOUTUBE</a>
+    </div>
+
+    <div class="terminal">
+      <div><b>TERMINAL // WPISZ KOMENDĘ:</b> <span style="opacity:.7">help / odcinki / kontakt / play</span></div>
+      <div id="out">&gt; System gotowy. Wpisz "help" i naciśnij ENTER.</div>
+      <div id="cmdline"><span>&gt;</span><input id="cmd" placeholder="wpisz komendę..." autocomplete="off"></div>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section id="contact" class="panel">
+    <h2>&gt;&gt; DANE KONTAKTOWE // PLIK OSOBOWY</h2>
+    <div class="profile">
+      <div><b>IMIĘ / PSEUDONIM:</b> <span class="placeholder">[DO UZUPEŁNIENIA]</span></div>
+      <div><b>O MNIE:</b> <span class="placeholder">[TU WPISZ KILKA ZDAŃ O SOBIE]</span></div>
+      <div><b>E-MAIL:</b> <span class="placeholder">[DO UZUPEŁNIENIA]</span></div>
+      <div><b>INSTAGRAM:</b> <span class="placeholder">[DO UZUPEŁNIENIA]</span></div>
+      <div><b>TIKTOK / INNE:</b> <span class="placeholder">[DO UZUPEŁNIENIA]</span></div>
+    </div>
+    <h3>// WYŚLIJ TRANSMISJĘ</h3>
+    <form onsubmit="sendMsg(event)">
+      <div class="field"><label>NADAWCA</label><input required="" placeholder="Twoje imię / nick"></div>
+      <div class="field"><label>TEMAT</label><input required="" placeholder="Temat wiadomości"></div>
+      <div class="field"><label>WIADOMOŚĆ</label><textarea required="" placeholder="Napisz wiadomość..."></textarea></div>
+      <button class="btn" type="submit">WYŚLIJ TRANSMISJĘ &gt;</button>
+      <p id="sent" style="display:none;margin-top:12px">✅ TRANSMISJA WYSŁANA. OCZEKUJ ODPOWIEDZI.</p>
+    </form>
+  </section>
+  <div class="footer">ZAINFEKOWANI © 2026 • NIE MA ANTIDOTUM • ZOSTAŃ ZAINFEKOWANY 👾</div>
+</div>
+<script>
+function show(id){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.getElementById('b-home').classList.toggle('active',id==='home');
+  document.getElementById('b-contact').classList.toggle('active',id==='contact');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+const txt="Znalazłeś sygnał. Podcast ZAINFEKOWANI nadaje... Usadow się, podgłośnij i daj się zainfekować. Nie ma odwrotu.";
+let i=0; (function type(){ if(i<=txt.length){ document.getElementById('typed').textContent=txt.slice(0,i); i++; setTimeout(type,28);} })();
+setInterval(()=>{ document.getElementById('clock').textContent=new Date().toLocaleTimeString('pl-PL'); },1000);
+const out=document.getElementById('out');
+function play(n){ out.textContent+="\n> Odtwarzanie: "+n+" ... [TU PODŁĄCZ PLIK AUDIO / LINK]"; out.scrollTop=out.scrollHeight; }
+function sendMsg(e){ e.preventDefault(); document.getElementById('sent').style.display='block'; e.target.reset(); }
+document.getElementById('cmd').addEventListener('keydown',e=>{
+  if(e.key!=='Enter') return;
+  const v=e.target.value.trim().toLowerCase(); e.target.value='';
+  out.textContent+="\n> "+v;
+  if(v==='help') out.textContent+="\nDostępne komendy: odcinki, kontakt, play, clear";
+  else if(v==='odcinki') out.textContent+="\nODC. 001 / 002 / 003 — wszystkie nadane. Wybierz jeden na górze.";
+  else if(v==='kontakt') { out.textContent+="\nPrzełączam na KONTAKT..."; show('contact'); }
+  else if(v==='play') out.textContent+="\n▶ Odtwarzanie najnowszej transmisji... [PODŁĄCZ AUDIO]";
+  else if(v==='clear') out.textContent="> System gotowy.";
+  else if(v) out.textContent+="\nNieznana komenda. Wpisz 'help'.";
+  out.scrollTop=out.scrollHeight;
+});
+</script>
+<script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}function isInlineMediaSlotElement(node){return !!(node&&node.getAttribute&&node.getAttribute("data-clippy-inline-media-slot")!==null)}function findInlineMediaSlot(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(isInlineMediaSlotElement(node))return node}return null}function readInlineMediaUrl(node){if(!node)return null;return node.getAttribute&&((node.getAttribute("data-clippy-inline-media-url")||node.getAttribute("data-url")||node.getAttribute("data_url")))||node.href||null}function stripHash(url){return String(url).replace(/#.*$/,"")}function urlsMatch(a,b){if(!a||!b)return false;try{return stripHash(new URL(a,loc).href)===stripHash(new URL(b,loc).href)}catch(_){return stripHash(a)===stripHash(b)}}function isFirstPartyReelUrl(value){try{var url=new URL(value,loc);if(url.protocol!=="https:")return false;var host=url.hostname.toLowerCase();var supported=host==="instagram.com"||host.endsWith(".instagram.com")||host==="facebook.com"||host.endsWith(".facebook.com");return supported&&/\/reels?\//i.test(url.pathname)}catch(_){return false}}function isInlineMediaUrlClick(node,href){var slot=findInlineMediaSlot(node);if(!slot)return false;var slotUrl=readInlineMediaUrl(slot);if(slotUrl)return urlsMatch(href,slotUrl);return isFirstPartyReelUrl(href)}function findDataHref(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(node.getAttribute){var href=node.getAttribute("data-href")||node.getAttribute("data-url");if(href)return{href:href,node:node}}}return null}var nativeOpen=window.open;window.open=function(url){if(parent!==window&&typeof url==="string"&&/^https?:\/\//.test(url)){parent.postMessage({type:"ecto:usercontent-link-click",href:url},"*");return null}return nativeOpen?nativeOpen.apply(window,arguments):null};document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;if(parent===window)return;var a=target.closest?target.closest("a[href]"):null;if(a&&a.href&&/^https?:\/\//.test(a.href)&&a.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(a,a.href))return;var productId=extractProductId(target)||extractProductId(a);if(productId){e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"*");return}e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:a.href},"*");return}var dataHref=findDataHref(target);if(dataHref&&/^https?:\/\//.test(dataHref.href)&&dataHref.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(dataHref.node,dataHref.href))return;e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:dataHref.href},"*")}},true)})();</script><script>(function(){var FOCUS_TYPE="ecto:artifact-focus-request";var CLOSE_TYPE="ecto:artifact-close-request";function focusArtifactDocument(){var body=document.body;if(!body)return;try{window.focus();}catch(e){}if(!body.hasAttribute("tabindex"))body.setAttribute("tabindex","-1");try{body.focus({preventScroll:true});}catch(e){try{body.focus();}catch(e2){}}}window.addEventListener("message",function(event){if(event.source!==window.parent)return;var data=event.data;if(!data||typeof data!=="object"||data.type!==FOCUS_TYPE)return;if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",focusArtifactDocument,{once:true});return;}focusArtifactDocument();});window.addEventListener("keydown",function(event){if(event.key!=="Escape")return;window.setTimeout(function(){if(event.defaultPrevented)return;window.parent.postMessage({type:CLOSE_TYPE},"*");},0);});})();</script>
+
+</body></html>
