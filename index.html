@@ -1,712 +1,259 @@
 ﻿<!DOCTYPE html>
 <html lang="pl">
-<head><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3141316180754333"
+<head>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3141316180754333"
      crossorigin="anonymous"></script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HOMEPAGE // ZAINFEKOWANI</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg-core: #040805;
-    --bg-panel: #08140b;
-    --bg-panel-hover: #0d2112;
-    --phosphor: #29f46c;
-    --phosphor-bright: #67ff9c;
-    --phosphor-dim: #158c3e;
-    --phosphor-muted: #0e5c29;
-    --border-dim: rgba(41, 244, 108, 0.28);
-    --border-bright: rgba(41, 244, 108, 0.72);
-    --glow-sm: 0 0 8px rgba(41, 244, 108, 0.35);
-    --glow-md: 0 0 18px rgba(41, 244, 108, 0.45);
-    --glow-lg: 0 0 28px rgba(41, 244, 108, 0.55);
-  }
-
-  * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
-
-  ::selection {
-    background-color: #29f46c;
-    background-image: repeating-linear-gradient(
-      to bottom,
-      rgba(0, 0, 0, 0.28) 0px,
-      rgba(0, 0, 0, 0.28) 1px,
-      transparent 1px,
-      transparent 3px
-    );
-    color: #020502;
-    text-shadow: none;
-  }
-
-  html, body {
-    background-color: var(--bg-core);
-    color: var(--phosphor);
-    font-family: "JetBrains Mono", "Fira Code", "Share Tech Mono", monospace;
-    font-size: 14px;
-    line-height: 1.5;
-    min-height: 100vh;
-    overflow-x: hidden;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 90;
-    background: repeating-linear-gradient(
-      to bottom,
-      rgba(0, 0, 0, 0.26) 0px,
-      rgba(0, 0, 0, 0.26) 1px,
-      rgba(41, 244, 108, 0.025) 2px,
-      transparent 3px
-    );
-  }
-
-  body::after {
-    content: "";
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 91;
-    background: radial-gradient(
-      circle at center,
-      transparent 62%,
-      rgba(0, 4, 1, 0.58) 100%
-    );
-  }
-
-  .crt-shell {
-    position: relative;
-    max-width: 1060px;
-    margin: 0 auto;
-    padding: 20px 24px 36px;
-    z-index: 2;
-  }
-
-  .top-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 16px;
-    padding-bottom: 14px;
-    border-bottom: 1px solid var(--border-dim);
-  }
-
-  .top-brand-title {
-    font-size: 20px;
-    font-weight: 700;
-    letter-spacing: 0.22em;
-    color: var(--phosphor-bright);
-    text-shadow: var(--glow-sm);
-    line-height: 1.15;
-  }
-
-  .top-brand-sub {
-    margin-top: 4px;
-    font-size: 11px;
-    letter-spacing: 0.16em;
-    color: var(--phosphor-dim);
-    text-transform: uppercase;
-  }
-
-  .top-network {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    text-align: right;
-    font-size: 10px;
-    letter-spacing: 0.14em;
-    color: var(--phosphor);
-    line-height: 1.25;
-  }
-
-  .signal-bars {
-    display: inline-flex;
-    align-items: flex-end;
-    gap: 2px;
-    height: 12px;
-  }
-
-  .signal-bars span {
-    display: block;
-    width: 2px;
-    background: var(--phosphor);
-    box-shadow: var(--glow-sm);
-  }
-
-  .signal-bars span:nth-child(1) { height: 4px; }
-  .signal-bars span:nth-child(2) { height: 7px; }
-  .signal-bars span:nth-child(3) { height: 10px; }
-  .signal-bars span:nth-child(4) { height: 12px; }
-
-  .hero-block {
-    padding: 24px 12px 22px;
-    text-align: center;
-  }
-
-  .hero-kicker {
-    font-size: 11px;
-    letter-spacing: 0.26em;
-    color: var(--phosphor-dim);
-    margin-bottom: 6px;
-  }
-
-  .hero-title-wrap {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 14px;
-    flex-wrap: wrap;
-  }
-
-  .hero-title {
-    font-size: clamp(38px, 6.2vw, 66px);
-    font-weight: 700;
-    letter-spacing: 0.09em;
-    line-height: 1.05;
-    color: var(--phosphor-bright);
-    text-shadow:
-      0 0 12px rgba(41, 244, 108, 0.55),
-      0 0 28px rgba(41, 244, 108, 0.32);
-  }
-
-  .hero-invader {
-    font-size: clamp(34px, 5.4vw, 56px);
-    line-height: 1;
-    filter: hue-rotate(255deg) saturate(1.45) brightness(1.05) drop-shadow(0 0 12px rgba(168, 85, 247, 0.65));
-    user-select: none;
-  }
-
-  .hero-tagline {
-    margin-top: 10px;
-    font-size: 13px;
-    color: #96ffc0;
-    letter-spacing: 0.02em;
-  }
-
-  .status-strip {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    padding: 7px 14px;
-    border-top: 1px solid var(--border-dim);
-    border-bottom: 1px solid var(--border-dim);
-    background: rgba(8, 20, 11, 0.55);
-    font-size: 11px;
-    letter-spacing: 0.14em;
-    color: var(--phosphor-dim);
-  }
-
-  .status-signal {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    color: var(--phosphor);
-  }
-
-  .status-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: var(--phosphor-bright);
-    box-shadow: var(--glow-md);
-  }
-
-  .nav-tabs {
-    display: flex;
-    gap: 10px;
-    margin-top: 16px;
-    margin-bottom: 16px;
-  }
-
-  .nav-tab {
-    appearance: none;
-    background: var(--bg-panel);
-    color: var(--phosphor);
-    border: 1px solid var(--border-dim);
-    padding: 8px 16px;
-    font-family: inherit;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    cursor: pointer;
-    transition: all 0.15s ease;
-  }
-
-  .nav-tab:hover {
-    border-color: var(--border-bright);
-    background: var(--bg-panel-hover);
-  }
-
-  .nav-tab.is-active {
-    background: var(--phosphor);
-    color: #030905;
-    border-color: var(--phosphor-bright);
-    box-shadow: var(--glow-md);
-  }
-
-  .panel {
-    position: relative;
-    background: rgba(8, 22, 12, 0.78);
-    border: 1px solid var(--border-dim);
-    padding: 18px 20px;
-    box-shadow: inset 0 0 24px rgba(41, 244, 108, 0.04);
-  }
-
-  .panel::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    background: repeating-linear-gradient(
-      to bottom,
-      rgba(41, 244, 108, 0.025) 0px,
-      rgba(41, 244, 108, 0.025) 1px,
-      transparent 1px,
-      transparent 3px
-    );
-  }
-
-  .panel-inner {
-    position: relative;
-    z-index: 1;
-  }
-
-  .welcome-box {
-    margin-bottom: 18px;
-  }
-
-  .welcome-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 10px;
-    letter-spacing: 0.18em;
-    color: var(--phosphor-dim);
-    margin-bottom: 8px;
-    text-transform: uppercase;
-  }
-
-  .welcome-text {
-    font-size: 14px;
-    line-height: 1.55;
-    color: var(--phosphor-bright);
-    text-shadow: var(--glow-sm);
-  }
-
-  .welcome-highlight {
-    color: var(--phosphor-bright);
-    font-weight: 700;
-  }
-
-  .block-cursor {
-    display: inline-block;
-    width: 9px;
-    height: 15px;
-    margin-left: 3px;
-    vertical-align: -2px;
-    background: var(--phosphor-bright);
-    box-shadow: var(--glow-md);
-    animation: blinkCursor 1s steps(1, end) infinite;
-  }
-
-  @keyframes blinkCursor {
-    0%, 49% { opacity: 1; }
-    50%, 100% { opacity: 0.15; }
-  }
-
-  .grid-two {
-    display: grid;
-    grid-template-columns: 1.05fr 0.95fr;
-    gap: 18px;
-    margin-bottom: 18px;
-  }
-
-  .section-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 12px;
-    padding-bottom: 10px;
-    margin-bottom: 12px;
-    border-bottom: 1px solid var(--border-dim);
-  }
-
-  .section-title {
-    font-size: 18px;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    color: var(--phosphor-bright);
-    text-shadow: var(--glow-sm);
-  }
-
-  .section-meta {
-    font-size: 10px;
-    letter-spacing: 0.16em;
-    color: var(--phosphor-dim);
-    text-transform: uppercase;
-  }
-
-  .about-lead {
-    font-size: 12.5px;
-    color: #9cfac0;
-    margin-bottom: 14px;
-    line-height: 1.55;
-  }
-
-  .about-placeholder {
-    border: 1px dashed rgba(41, 244, 108, 0.35);
-    padding: 8px 10px;
-    font-size: 11px;
-    color: var(--phosphor-dim);
-    background: rgba(4, 12, 6, 0.5);
-  }
-
-  .channels-intro {
-    font-size: 12px;
-    color: var(--phosphor-dim);
-    margin-bottom: 10px;
-  }
-
-  .channel-list {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-  }
-
-  .channel-link {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    padding: 7px 11px;
-    border: 1px solid var(--border-dim);
-    background: rgba(5, 15, 8, 0.72);
-    color: var(--phosphor);
-    text-decoration: none;
-    font-size: 12px;
-    transition: all 0.14s ease;
-  }
-
-  .channel-link:hover {
-    border-color: var(--border-bright);
-    background: var(--bg-panel-hover);
-    color: var(--phosphor-bright);
-    box-shadow: var(--glow-sm);
-  }
-
-  .channel-handle {
-    font-size: 10.5px;
-    color: var(--phosphor-dim);
-  }
-
-  .channel-arrow {
-    color: var(--phosphor-dim);
-    font-size: 12px;
-  }
-
-  .episodes-stack {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-top: 10px;
-  }
-
-  .episode-card {
-    border: 1px solid var(--border-dim);
-    background: rgba(5, 15, 8, 0.78);
-    padding: 12px 14px;
-  }
-
-  .episode-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 14px;
-  }
-
-  .episode-code-box {
-    border: 1px solid var(--border-bright);
-    padding: 4px 8px;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    color: var(--phosphor-bright);
-    background: rgba(41, 244, 108, 0.08);
-    white-space: nowrap;
-  }
-
-  .episode-info {
-    flex: 1;
-    min-width: 0;
-  }
-
-  .episode-title {
-    font-size: 13px;
-    font-weight: 700;
-    color: var(--phosphor-bright);
-    margin-bottom: 3px;
-  }
-
-  .episode-desc {
-    font-size: 11.5px;
-    color: #8eeeb3;
-    line-height: 1.45;
-  }
-
-  .episode-dur {
-    margin-top: 5px;
-    font-size: 10px;
-    letter-spacing: 0.14em;
-    color: var(--phosphor-dim);
-  }
-
-  .btn-play {
-    appearance: none;
-    background: rgba(8, 22, 12, 0.9);
-    color: var(--phosphor-bright);
-    border: 1px solid var(--border-bright);
-    padding: 7px 12px;
-    font-family: inherit;
-    font-size: 10.5px;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    cursor: pointer;
-    white-space: nowrap;
-    transition: all 0.14s ease;
-  }
-
-  .btn-play:hover,
-  .btn-play.is-playing {
-    background: var(--phosphor);
-    color: #030905;
-    box-shadow: var(--glow-md);
-  }
-
-  .episode-player-drawer {
-    display: none;
-    margin-top: 10px;
-    padding-top: 10px;
-    border-top: 1px dashed var(--border-dim);
-  }
-
-  .episode-player-drawer.is-open {
-    display: block;
-  }
-
-  .player-controls-row {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-    font-size: 11px;
-  }
-
-  .player-seek {
-    flex: 1;
-    min-width: 140px;
-    accent-color: var(--phosphor);
-    cursor: pointer;
-  }
-
-  .player-status-note {
-    margin-top: 6px;
-    font-size: 10.5px;
-    color: var(--phosphor-dim);
-  }
-
-  .terminal-panel {
-    margin-top: 18px;
-  }
-
-  .terminal-screen {
-    border: 1px solid var(--border-dim);
-    background: rgba(3, 10, 5, 0.88);
-    padding: 12px 14px;
-    min-height: 112px;
-    max-height: 220px;
-    overflow-y: auto;
-    font-size: 12px;
-    line-height: 1.5;
-    color: #94f7b9;
-    margin-bottom: 10px;
-  }
-
-  .terminal-line-cmd {
-    color: var(--phosphor-bright);
-    font-weight: 600;
-  }
-
-  .terminal-form {
-    display: flex;
-    gap: 10px;
-    margin-bottom: 10px;
-  }
-
-  .terminal-input {
-    flex: 1;
-    background: rgba(4, 12, 6, 0.9);
-    border: 1px solid var(--border-dim);
-    color: var(--phosphor-bright);
-    padding: 8px 12px;
-    font-family: inherit;
-    font-size: 12px;
-    outline: none;
-  }
-
-  .terminal-input:focus {
-    border-color: var(--border-bright);
-    box-shadow: var(--glow-sm);
-  }
-
-  .btn-exec {
-    appearance: none;
-    background: var(--phosphor);
-    color: #030905;
-    border: 1px solid var(--phosphor-bright);
-    padding: 8px 14px;
-    font-family: inherit;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    cursor: pointer;
-    box-shadow: var(--glow-sm);
-  }
-
-  .quick-cmds {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-  }
-
-  .quick-cmd {
-    appearance: none;
-    background: rgba(6, 18, 10, 0.85);
-    color: var(--phosphor);
-    border: 1px solid var(--border-dim);
-    padding: 4px 10px;
-    font-family: inherit;
-    font-size: 11px;
-    cursor: pointer;
-  }
-
-  .quick-cmd:hover {
-    border-color: var(--border-bright);
-    color: var(--phosphor-bright);
-  }
-
-  .contact-view {
-    display: none;
-  }
-
-  .contact-view.is-visible {
-    display: block;
-  }
-
-  .main-view.is-hidden {
-    display: none;
-  }
-
-  .contact-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 18px;
-    margin-top: 12px;
-  }
-
-  .field-group {
-    margin-bottom: 10px;
-  }
-
-  .field-label {
-    display: block;
-    font-size: 10.5px;
-    letter-spacing: 0.14em;
-    color: var(--phosphor-dim);
-    margin-bottom: 4px;
-    text-transform: uppercase;
-  }
-
-  .field-input,
-  .field-textarea {
-    width: 100%;
-    background: rgba(4, 12, 6, 0.9);
-    border: 1px solid var(--border-dim);
-    color: var(--phosphor-bright);
-    padding: 8px 10px;
-    font-family: inherit;
-    font-size: 12px;
-    outline: none;
-  }
-
-  .field-textarea {
-    min-height: 92px;
-    resize: vertical;
-  }
-
-  .field-input:focus,
-  .field-textarea:focus {
-    border-color: var(--border-bright);
-  }
-
-  .saved-msg-item {
-    border: 1px solid var(--border-dim);
-    background: rgba(4, 12, 6, 0.72);
-    padding: 8px 10px;
-    margin-bottom: 8px;
-    font-size: 11.5px;
-  }
-
-  .page-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 22px;
-    padding-top: 12px;
-    border-top: 1px solid var(--border-dim);
-    font-size: 10.5px;
-    letter-spacing: 0.14em;
-    color: var(--phosphor-dim);
-    text-transform: uppercase;
-  }
-
-  @media (max-width: 780px) {
-    .grid-two,
-    .contact-grid {
-      grid-template-columns: 1fr;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOMEPAGE // ZAINFEKOWANI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-core: #040805;
+      --bg-panel: #08140b;
+      --bg-panel-hover: #0d2112;
+      --phosphor: #29f46c;
+      --phosphor-bright: #67ff9c;
+      --phosphor-dim: #158c3e;
+      --border-dim: rgba(41, 244, 108, 0.28);
+      --border-bright: rgba(41, 244, 108, 0.72);
+      --glow-sm: 0 0 8px rgba(41, 244, 108, 0.35);
+      --glow-md: 0 0 18px rgba(41, 244, 108, 0.45);
+      --glow-lg: 0 0 28px rgba(41, 244, 108, 0.55);
     }
 
-    .episode-top {
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    ::selection {
+      background-color: #29f46c;
+      background-image: repeating-linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.28) 0px,
+        rgba(0, 0, 0, 0.28) 1px,
+        transparent 1px,
+        transparent 3px
+      );
+      color: #020502;
+      text-shadow: none;
+    }
+
+    html, body {
+      background-color: var(--bg-core);
+      color: var(--phosphor);
+      font-family: "JetBrains Mono", "Fira Code", "Share Tech Mono", monospace;
+      font-size: 14px;
+      line-height: 1.5;
+      min-height: 100vh;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 90;
+      background: repeating-linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.26) 0px,
+        rgba(0, 0, 0, 0.26) 1px,
+        rgba(41, 244, 108, 0.025) 2px,
+        transparent 3px
+      );
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 91;
+      background: radial-gradient(circle at center, transparent 62%, rgba(0, 4, 1, 0.58) 100%);
+    }
+
+    .crt-shell { position: relative; max-width: 1060px; margin: 0 auto; padding: 20px 24px 36px; z-index: 2; }
+    .top-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding-bottom: 14px; border-bottom: 1px solid var(--border-dim); }
+    .top-brand-title { font-size: 20px; font-weight: 700; letter-spacing: 0.22em; color: var(--phosphor-bright); text-shadow: var(--glow-sm); line-height: 1.15; }
+    .top-brand-sub { margin-top: 4px; font-size: 11px; letter-spacing: 0.16em; color: var(--phosphor-dim); text-transform: uppercase; }
+    .top-network { display: flex; align-items: center; gap: 8px; text-align: right; font-size: 10px; letter-spacing: 0.14em; color: var(--phosphor); line-height: 1.25; }
+    .signal-bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; }
+    .signal-bars span { display: block; width: 2px; background: var(--phosphor); box-shadow: var(--glow-sm); }
+    .signal-bars span:nth-child(1) { height: 4px; }
+    .signal-bars span:nth-child(2) { height: 7px; }
+    .signal-bars span:nth-child(3) { height: 10px; }
+    .signal-bars span:nth-child(4) { height: 12px; }
+
+    .hero-block { padding: 24px 12px 22px; text-align: center; }
+    .hero-kicker { font-size: 11px; letter-spacing: 0.26em; color: var(--phosphor-dim); margin-bottom: 6px; }
+    .hero-title-wrap { display: inline-flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .hero-title { font-size: clamp(38px, 6.2vw, 66px); font-weight: 700; letter-spacing: 0.09em; line-height: 1.05; color: var(--phosphor-bright); text-shadow: 0 0 12px rgba(41, 244, 108, 0.55), 0 0 28px rgba(41, 244, 108, 0.32); }
+    .hero-title-link, .hero-title-link:link, .hero-title-link:visited, .hero-title-link:hover, .hero-title-link:active, .hero-title-link:focus { color: inherit; text-decoration: none; text-shadow: inherit; outline: none; }
+    .hero-invader { font-size: clamp(34px, 5.4vw, 56px); line-height: 1; filter: hue-rotate(255deg) saturate(1.45) brightness(1.05) drop-shadow(0 0 12px rgba(168, 85, 247, 0.65)); user-select: none; }
+    .hero-tagline { margin-top: 10px; font-size: 13px; color: #96ffc0; }
+
+    .status-strip { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding: 7px 14px; border-top: 1px solid var(--border-dim); border-bottom: 1px solid var(--border-dim); background: rgba(8, 20, 11, 0.55); font-size: 11px; letter-spacing: 0.14em; color: var(--phosphor-dim); }
+    .status-signal { display: inline-flex; align-items: center; gap: 6px; color: var(--phosphor); }
+    .status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--phosphor-bright); box-shadow: var(--glow-md); }
+
+    .nav-tabs { display: flex; gap: 10px; margin: 16px 0; flex-wrap: wrap; }
+    .nav-tab { appearance: none; background: var(--bg-panel); color: var(--phosphor); border: 1px solid var(--border-dim); padding: 8px 16px; font-family: inherit; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer; transition: all 0.15s ease; }
+    .nav-tab:hover { border-color: var(--border-bright); background: var(--bg-panel-hover); }
+    .nav-tab.is-active { background: var(--phosphor); color: #030905; border-color: var(--phosphor-bright); box-shadow: var(--glow-md); }
+
+    .panel { position: relative; background: rgba(8, 22, 12, 0.78); border: 1px solid var(--border-dim); padding: 18px 20px; box-shadow: inset 0 0 24px rgba(41, 244, 108, 0.04); }
+    .panel::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(to bottom, rgba(41, 244, 108, 0.025) 0px, rgba(41, 244, 108, 0.025) 1px, transparent 1px, transparent 3px); }
+    .panel-inner { position: relative; z-index: 1; }
+
+    .welcome-box { margin-bottom: 18px; }
+    .welcome-label { font-size: 10px; letter-spacing: 0.18em; color: var(--phosphor-dim); margin-bottom: 8px; text-transform: uppercase; }
+    .welcome-text { font-size: 14px; line-height: 1.55; color: var(--phosphor-bright); text-shadow: var(--glow-sm); }
+    .welcome-highlight { color: var(--phosphor-bright); font-weight: 700; }
+    .block-cursor { display: inline-block; width: 9px; height: 15px; margin-left: 3px; vertical-align: -2px; background: var(--phosphor-bright); box-shadow: var(--glow-md); animation: blinkCursor 1s steps(1, end) infinite; }
+    @keyframes blinkCursor { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+
+    .grid-two { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 18px; margin-top: 18px; }
+    .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border-dim); }
+    .section-title { font-size: 18px; font-weight: 700; letter-spacing: 0.06em; color: var(--phosphor-bright); text-shadow: var(--glow-sm); }
+    .section-meta { font-size: 10px; letter-spacing: 0.16em; color: var(--phosphor-dim); text-transform: uppercase; }
+
+    .about-lead { font-size: 12.5px; color: #9cfac0; margin-bottom: 12px; line-height: 1.55; }
+    .channel-list { display: flex; flex-direction: column; gap: 6px; }
+    .channel-link { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 7px 11px; border: 1px solid var(--border-dim); background: rgba(5, 15, 8, 0.72); color: var(--phosphor); text-decoration: none; font-size: 12px; transition: all 0.14s ease; }
+    .channel-link:hover { border-color: var(--border-bright); background: var(--bg-panel-hover); color: var(--phosphor-bright); box-shadow: var(--glow-sm); }
+    .channel-handle { font-size: 10.5px; color: var(--phosphor-dim); }
+
+    .episodes-stack { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+    .episode-card { border: 1px solid var(--border-dim); background: rgba(5, 15, 8, 0.78); padding: 12px 14px; }
+    .episode-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .episode-code-box { border: 1px solid var(--border-bright); padding: 4px 8px; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; color: var(--phosphor-bright); background: rgba(41, 244, 108, 0.08); white-space: nowrap; }
+    .episode-info { flex: 1; min-width: 0; }
+    .episode-title { font-size: 13px; font-weight: 700; color: var(--phosphor-bright); margin-bottom: 3px; }
+    .episode-desc { font-size: 11.5px; color: #8eeeb3; line-height: 1.45; }
+    .episode-dur { margin-top: 5px; font-size: 10px; letter-spacing: 0.14em; color: var(--phosphor-dim); }
+
+    .episode-actions { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+    .btn-play, .btn-mini, .btn-yt {
+      appearance: none;
+      background: rgba(8, 22, 12, 0.9);
+      color: var(--phosphor-bright);
+      border: 1px solid var(--border-bright);
+      padding: 7px 11px;
+      font-family: inherit;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.14s ease;
+    }
+    .btn-play:hover, .btn-play.is-playing, .btn-mini:hover, .btn-yt:hover {
+      background: var(--phosphor);
+      color: #030905;
+      box-shadow: var(--glow-md);
+    }
+
+    .episode-notes {
+      display: none;
+      margin-top: 10px;
+      padding: 12px;
+      border-top: 1px dashed var(--border-dim);
+      background: rgba(3, 10, 5, 0.72);
+      font-size: 11.5px;
+      color: #b7ffd2;
+    }
+    .episode-notes.is-open { display: block; }
+    .notes-heading {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--phosphor-bright);
+      margin-bottom: 6px;
+    }
+    .notes-toc {
+      list-style: none;
+      margin: 0 0 12px 0;
+      padding: 0;
+      display: flex;
       flex-direction: column;
-      align-items: flex-start;
+      gap: 5px;
     }
-  }
+    .notes-toc li {
+      display: flex;
+      gap: 10px;
+      align-items: baseline;
+    }
+    .notes-time-btn {
+      appearance: none;
+      background: rgba(41, 244, 108, 0.08);
+      border: 1px solid var(--border-dim);
+      color: var(--phosphor-bright);
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 6px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.14s ease;
+    }
+    .notes-time-btn:hover {
+      background: var(--phosphor);
+      color: #030905;
+      border-color: var(--phosphor-bright);
+    }
+    .notes-summary {
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-dim);
+      color: #9cfac0;
+      line-height: 1.55;
+    }
 
-  .hero-title-link,
-  .hero-title-link:link,
-  .hero-title-link:visited,
-  .hero-title-link:hover,
-  .hero-title-link:active,
-  .hero-title-link:focus {
-    color: inherit;
-    text-decoration: none;
-    text-shadow: inherit;
-    outline: none;
-  }
-</style>
+    .episode-player-drawer { display: none; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border-dim); }
+    .episode-player-drawer.is-open { display: block; }
+    .player-controls-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 11px; }
+    .player-seek { flex: 1; min-width: 140px; accent-color: var(--phosphor); cursor: pointer; }
+    .player-status-note { margin-top: 6px; font-size: 10.5px; color: var(--phosphor-dim); }
+
+    .terminal-panel { margin-top: 18px; }
+    .terminal-screen { border: 1px solid var(--border-dim); background: rgba(3, 10, 5, 0.88); padding: 12px 14px; min-height: 112px; max-height: 220px; overflow-y: auto; font-size: 12px; line-height: 1.5; color: #94f7b9; margin-bottom: 10px; }
+    .terminal-line-cmd { color: var(--phosphor-bright); font-weight: 600; }
+    .terminal-form { display: flex; gap: 10px; margin-bottom: 10px; }
+    .terminal-input, .field-input, .field-textarea { width: 100%; background: rgba(4, 12, 6, 0.9); border: 1px solid var(--border-dim); color: var(--phosphor-bright); padding: 8px 12px; font-family: inherit; font-size: 12px; outline: none; }
+    .terminal-input { flex: 1; }
+    .btn-exec { appearance: none; background: var(--phosphor); color: #030905; border: 1px solid var(--phosphor-bright); padding: 8px 14px; font-family: inherit; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; cursor: pointer; box-shadow: var(--glow-sm); }
+    .quick-cmds { display: flex; flex-wrap: wrap; gap: 6px; }
+    .quick-cmd { appearance: none; background: rgba(6, 18, 10, 0.85); color: var(--phosphor); border: 1px solid var(--border-dim); padding: 4px 10px; font-family: inherit; font-size: 11px; cursor: pointer; }
+    .quick-cmd:hover { border-color: var(--border-bright); color: var(--phosphor-bright); }
+
+    .contact-view { display: none; }
+    .contact-view.is-visible { display: block; }
+    .main-view.is-hidden { display: none; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 12px; }
+    .field-group { margin-bottom: 10px; }
+    .field-label { display: block; font-size: 10.5px; letter-spacing: 0.14em; color: var(--phosphor-dim); margin-bottom: 4px; text-transform: uppercase; }
+    .field-textarea { min-height: 92px; resize: vertical; }
+    .saved-msg-item { border: 1px solid var(--border-dim); background: rgba(4, 12, 6, 0.72); padding: 8px 10px; margin-bottom: 8px; font-size: 11.5px; }
+
+    .page-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 22px; padding-top: 12px; border-top: 1px solid var(--border-dim); font-size: 10.5px; letter-spacing: 0.14em; color: var(--phosphor-dim); text-transform: uppercase; }
+    .footer-btn { background: none; border: none; color: var(--phosphor); font-family: inherit; font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: underline; cursor: pointer; }
+
+    .modal-backdrop { display: none; position: fixed; inset: 0; z-index: 120; background: rgba(0, 4, 1, 0.85); align-items: center; justify-content: center; padding: 20px; }
+    .modal-backdrop.is-open { display: flex; }
+    .modal-box { max-width: 680px; width: 100%; max-height: 85vh; overflow-y: auto; background: var(--bg-panel); border: 1px solid var(--border-bright); padding: 20px; color: #b7ffd2; font-size: 12.5px; }
+    .modal-box h3 { color: var(--phosphor-bright); margin-bottom: 10px; }
+    .modal-box p { margin-bottom: 10px; }
+
+    @media (max-width: 780px) {
+      .grid-two, .contact-grid { grid-template-columns: 1fr; }
+      .episode-top { flex-direction: column; align-items: flex-start; }
+      .episode-actions { justify-content: flex-start; }
+    }
+  </style>
 </head>
 <body>
   <div class="crt-shell">
@@ -716,9 +263,7 @@
         <div class="top-brand-sub">TERMINAL // KANAŁ OTWARTY</div>
       </div>
       <div class="top-network">
-        <span class="signal-bars" aria-hidden="true">
-          <span></span><span></span><span></span><span></span>
-        </span>
+        <span class="signal-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
         <div>SIEĆ<br>AKTYWNA</div>
       </div>
     </header>
@@ -727,15 +272,15 @@
       <div class="hero-kicker">NADAJE // PODCAST</div>
       <div class="hero-title-wrap">
         <h1 class="hero-title">
-      <a class="hero-title-link" href="https://www.youtube.com/@Zainfekowani" target="_blank" rel="noopener noreferrer">ZAINFEKOWANI</a>
-    </h1>
+          <a class="hero-title-link" href="https://www.youtube.com/@Zainfekowani" target="_blank" rel="noopener noreferrer">ZAINFEKOWANI</a>
+        </h1>
         <span class="hero-invader" aria-hidden="true">👾</span>
       </div>
       <p class="hero-tagline">Historie, które zostają pod skórą. Włącz terminal. Zostań na dłużej.</p>
     </section>
 
     <div class="status-strip">
-      <span>ZAINFEKOWANI OS v1.0</span>
+      <span>ZAINFEKOWANI OS v1.4</span>
       <span>//</span>
       <span class="status-signal"><span class="status-dot"></span>SYGNAŁ: STABILNY</span>
       <span>//</span>
@@ -750,7 +295,7 @@
     <main class="main-view" id="mainView">
       <section class="panel welcome-box" aria-label="Powitanie systemu">
         <div class="panel-inner">
-          <div class="welcome-label">>_ POWITANIE SYSTEMU</div>
+          <div class="welcome-label">&gt;_ POWITANIE SYSTEMU</div>
           <div class="welcome-text" id="welcomeTypewriter"></div>
         </div>
       </section>
@@ -759,9 +304,8 @@
         <div class="panel-inner">
           <div class="section-head">
             <h2 class="section-title" id="episodesHeading">03 // OSTATNIE TRANSMISJE</h2>
-            <span class="section-meta">SUKCES: 3/3 OK PLIKI</span>
+            <span class="section-meta">SUKCES: 5/5 OK PLIKI</span>
           </div>
-
           <div class="episodes-stack" id="episodesContainer"></div>
         </div>
       </section>
@@ -773,9 +317,11 @@
               <h2 class="section-title" id="aboutHeading">01 // O PODCAŚCIE</h2>
             </div>
             <p class="about-lead">
-              Każdy odcinek to cyfrowe śledztwo.<br>„Zainfekowani” czyli J.R.S odkrywa kulisy największych cyberataków w historii - od wirusów, które sparaliżowały szpitale, po złośliwe kody, które zmieniały bieg historii oraz śmieszne łańcuszki wysyłane mailem.<br>Zanurz się w świat, w którym przestępcy nie noszą masek, lecz piszą wiersze w języku maszyn.<br>🔎 Śledzimy ślady<br>❓ Odkrywamy tajemnice<br>⚠️Uczymy, jak nie dać się zainfekować<br>👾 Zasubskrybuj, zanim system się zawiesi 👾 
+              Każdy odcinek to cyfrowe śledztwo. „Zainfekowani” odkrywa kulisy największych cyberataków i wpadek sieciowych w historii — od wirusów paraliżujących systemy po wygasłe domeny, kultowe żarty i łańcuszki.
             </p>
-            <div class="about-placeholder">[To tylko wstęp. Włącz plik!]</div>
+            <p class="about-lead">
+              Rozwijaj notatki pod odcinkami, aby zobaczyć spis treści z klikalnymi znacznikami czasu oraz skrót najważniejszych treści.
+            </p>
           </div>
         </section>
 
@@ -784,54 +330,21 @@
             <div class="section-head">
               <h2 class="section-title" id="listenHeading">02 // GDZIE SŁUCHAĆ</h2>
             </div>
-            <p class="channels-intro">Wybierz kanał. Sygnał jest wszędzie.</p>
             <div class="channel-list">
-              <a class="channel-link" href="https://buycoffee.to/zainfekowani" target="_blank" rel="noopener noreferrer">
-                <span>Wesprzyj mnie kupując mi kawę <span class="channel-handle">// buycoffee.to/zainfekowani</span></span>
-                <span class="channel-arrow">&gt;</span>
-              </a>
-              <a class="channel-link" href="https://youtube.com/@zainfekowani" target="_blank" rel="noopener noreferrer">
-                <span>YouTube <span class="channel-handle">// @zainfekowani</span></span>
-                <span class="channel-arrow">&gt;</span>
-              </a>
-              <a class="channel-link" href="https://open.spotify.com/user/zainfekowani" target="_blank" rel="noopener noreferrer">
-                <span>Spotify <span class="channel-handle">// zainfekowani</span></span>
-                <span class="channel-arrow">&gt;</span>
-              </a>
-              <a class="channel-link" href="https://tiktok.com/@zainfekowani.podcast" target="_blank" rel="noopener noreferrer">
-                <span>TikTok <span class="channel-handle">// @zainfekowani.podcast</span></span>
-                <span class="channel-arrow">&gt;</span>
-              </a>
-              <a class="channel-link" href="https://instagram.com/zainfekowani" target="_blank" rel="noopener noreferrer">
-                <span>Instagram <span class="channel-handle">// @zainfekowani</span></span>
-                <span class="channel-arrow">&gt;</span>
-              </a>
-              <a class="channel-link" href="https://facebook.com/zainfekowani" target="_blank" rel="noopener noreferrer">
-                <span>Facebook <span class="channel-handle">// zainfekowani</span></span>
-                <span class="channel-arrow">&gt;</span>
-              </a>
-              <a class="channel-link" href="https://x.com/zainfekowani" target="_blank" rel="noopener noreferrer">
-                <span>Zainfekowani <span class="channel-handle">// x.com/zainfekowani</span></span>
-                <span class="channel-arrow">&gt;</span>
-              </a>
-              <a class="channel-link" href="https://podcasts.apple.com/pl/podcast/zainfekowani/id6842307935?aid=447445bc-e5b7-4ac6-b518-fc3cc0c95f1b&at=1000lHKX&cid=1874caf9-04e1-4f17-8f83-faae45292520&ct=linktree_http&itscg=30200&itsct=linktree_podcast&l=pl&lid=639603879&ls=1&src=Linktree" target="_blank" rel="noopener noreferrer">
-                <span>Apple Podcasts <span class="channel-handle">// zainfekowani</span></span>
-                <span class="channel-arrow">&gt;</span>
-              </a>
-              <a class="channel-link" href="https://castbox.fm/channel/Zainfekowani-id7516418?country=us" target="_blank" rel="noopener noreferrer">
-                <span>Castbox <span class="channel-handle">// zainfekowani</span></span>
-                <span class="channel-arrow">&gt;</span>
-              </a>
-              <a class="channel-link" href="https://overcast.fm/+Bbflyk7e7g" target="_blank" rel="noopener noreferrer">
-                <span>OverCast <span class="channel-handle">// zainfekowani</span></span>
-                <span class="channel-arrow">&gt;</span>
-              </a>
+              <a class="channel-link" href="https://buycoffee.to/zainfekowani" target="_blank" rel="noopener noreferrer"><span>BuyCoffee <span class="channel-handle">// buycoffee.to/zainfekowani</span></span><span>&gt;</span></a>
+              <a class="channel-link" href="https://youtube.com/@zainfekowani" target="_blank" rel="noopener noreferrer"><span>YouTube <span class="channel-handle">// @zainfekowani</span></span><span>&gt;</span></a>
+              <a class="channel-link" href="https://open.spotify.com/user/zainfekowani" target="_blank" rel="noopener noreferrer"><span>Spotify <span class="channel-handle">// zainfekowani</span></span><span>&gt;</span></a>
+              <a class="channel-link" href="https://tiktok.com/@zainfekowani.podcast" target="_blank" rel="noopener noreferrer"><span>TikTok <span class="channel-handle">// @zainfekowani.podcast</span></span><span>&gt;</span></a>
+              <a class="channel-link" href="https://instagram.com/zainfekowani" target="_blank" rel="noopener noreferrer"><span>Instagram <span class="channel-handle">// @zainfekowani</span></span><span>&gt;</span></a>
+              <a class="channel-link" href="https://facebook.com/zainfekowani" target="_blank" rel="noopener noreferrer"><span>Facebook <span class="channel-handle">// zainfekowani</span></span><span>&gt;</span></a>
+              <a class="channel-link" href="https://x.com/zainfekowani" target="_blank" rel="noopener noreferrer"><span>X <span class="channel-handle">// x.com/zainfekowani</span></span><span>&gt;</span></a>
+              <a class="channel-link" href="https://podcasts.apple.com/pl/podcast/zainfekowani/id6842307935" target="_blank" rel="noopener noreferrer"><span>Apple Podcasts <span class="channel-handle">// zainfekowani</span></span><span>&gt;</span></a>
+              <a class="channel-link" href="https://castbox.fm/channel/Zainfekowani-id7516418?country=us" target="_blank" rel="noopener noreferrer"><span>Castbox <span class="channel-handle">// zainfekowani</span></span><span>&gt;</span></a>
+              <a class="channel-link" href="https://overcast.fm/+Bbflyk7e7g" target="_blank" rel="noopener noreferrer"><span>OverCast <span class="channel-handle">// zainfekowani</span></span><span>&gt;</span></a>
             </div>
           </div>
         </section>
       </div>
-
-      
 
       <section class="panel terminal-panel" aria-labelledby="terminalHeading">
         <div class="panel-inner">
@@ -839,25 +352,15 @@
             <h2 class="section-title" id="terminalHeading">04 // TERMINAL</h2>
             <span class="section-meta">WPISZ KOMENDĘ</span>
           </div>
-
           <div class="terminal-screen" id="terminalOutput">
             <div>ZAINFEKOWANI OS // sesja terminala rozpoczęta.</div>
             <div>Wpisz help, aby zobaczyć dostępne komendy.</div>
             <div>—</div>
           </div>
-
           <form class="terminal-form" id="terminalForm" onsubmit="handleTerminalSubmit(event)">
-            <input
-              type="text"
-              class="terminal-input"
-              id="terminalInput"
-              placeholder="Wpisz: help"
-              autocomplete="off"
-              spellcheck="false"
-            >
+            <input type="text" class="terminal-input" id="terminalInput" placeholder="Wpisz: help" autocomplete="off" spellcheck="false">
             <button type="submit" class="btn-exec">WYKONAJ &gt;</button>
           </form>
-
           <div class="quick-cmds">
             <button type="button" class="quick-cmd" onclick="runQuickCmd('help')">help</button>
             <button type="button" class="quick-cmd" onclick="runQuickCmd('odcinki')">odcinki</button>
@@ -875,7 +378,6 @@
             <h2 class="section-title">05 // KANAŁ KONTAKTOWY</h2>
             <span class="section-meta">LOKALNY BUFOR</span>
           </div>
-
           <div class="contact-grid">
             <form id="contactForm" onsubmit="handleContactSubmit(event)">
               <div class="field-group">
@@ -892,7 +394,6 @@
               </div>
               <button type="submit" class="btn-exec">WYŚLIJ DO BUFORA &gt;</button>
             </form>
-
             <div>
               <div class="field-label">Zapisane wiadomości w przeglądarce</div>
               <div id="savedMessagesList"></div>
@@ -904,55 +405,157 @@
 
     <footer class="page-footer">
       <span>ZAINFEKOWANI © 2026</span>
-      <span>KONIEC TRANSMISJI // POZOSTAŃ NA KANAŁE</span>
+      <button type="button" class="footer-btn" onclick="openPrivacyModal()">POLITYKA PRYWATNOŚCI / COOKIES</button>
     </footer>
   </div>
 
+  <div class="modal-backdrop" id="privacyModal" onclick="if(event.target===this)closePrivacyModal()">
+    <div class="modal-box">
+      <h3>Polityka prywatności i pliki cookie</h3>
+      <p>Strona <strong>Zainfekowani</strong> prezentuje materiały audio, notatki redakcyjne oraz linki do platform podcastowych.</p>
+      <p>W witrynie działa tag <strong>Google AdSense</strong> (<code>ca-pub-3141316180754333</code>), który może używać plików cookie do pomiaru i emisji reklam.</p>
+      <p>Wiadomości z formularza kontaktowego zapisywane są wyłącznie lokalnie w <code>localStorage</code> przeglądarki.</p>
+      <button type="button" class="btn-exec" onclick="closePrivacyModal()">ZAMKNIJ</button>
+    </div>
+  </div>
+
   <script>
-const EPISODES = [
+    const EPISODES = [
       {
         index: 1,
-        code: "OBC-004",
+        code: "ODC-005",
+        title: "Kto nie płaci za domenę, ten płaci wstydem - Nissan, Xerox, Google, Tesla i inni | Zainfekowani #5",
+        desc: "Od batalii o nissan.com, przez wygasłe domeny i automaty dropcatchers, po wpadkę Xeroxa z kodem QR na drukarce.",
+        duration: "19 MIN",
+        src: "audio/zainfekowani-05-domeny.mp3",
+        url: "https://www.youtube.com/watch?v=jcoIf0Or5aU",
+        toc: [
+          { time: "00:27", sec: 27, topic: "Wstęp – dlaczego domena nie jest pomnikiem z brązu" },
+          { time: "02:07", sec: 127, topic: "Spór o nissan.com i przejęcia po śmierci Uziego Nissana" },
+          { time: "07:12", sec: 432, topic: "Spory o nazwy – Tesla, lambo.com, Google, Microsoft i Foursquare" },
+          { time: "11:04", sec: 664, topic: "Automaty dropcatchers, Lady Pank i ryzyko phishingu" },
+          { time: "13:27", sec: 807, topic: "Wygasła domena Xeroxa / Arena Group i kody QR na drukarkach" }
+        ],
+        summary: "Odcinek pokazuje, że utrata kontroli nad domeną lub pozostawienie starych adresów w materiałach drukowanych i kodach QR nie wymaga włamania do sieci firmy. Kluczowe wnioski to pilnowanie terminów odnowień, 2FA, porządkowanie nieaktualnych odnośników oraz świadomość, że wygasłe adresy mogą trafić pod phishing lub szkodliwe treści."
+      },
+      {
+        index: 2,
+        code: "ODC-004",
         title: "Watykańczyk - żart, który przeszedł do historii polskiego internetu | Zainfekowani #4",
         desc: "Historia absurdalnego polskiego prankware z „Barką”, kremówkami i wyskakującymi okienkami, który zamienił się w cyfrowy folklor.",
         duration: "22 MIN",
         src: "audio/zainfekowani-04-watykanczyk.mp3",
-        url: "https://www.youtube.com/watch?v=_KhYWyNl0fU"
-      },
-      {
-        index: 2,
-        code: "OBC-003",
-        title: "Virut i Sality - wirusy infekujące pliki, tworzące botnety | Zainfekowani #3",
-        desc: "Polimorficzne wirusy infekujące pliki wykonywalne i multimedialne, stosujące techniki rootkit oraz tworzące botnety.",
-        duration: "17 MIN",
-        src: "audio/zainfekowani-03-virut-sality.mp3"
+        url: "https://www.youtube.com/watch?v=TFB3xA6bjCw",
+        toc: [
+          { time: "00:35", sec: 35, topic: "Prankware i joke malware jako osobny nurt polskiego internetu" },
+          { time: "01:48", sec: 108, topic: "Kontekst kulturowy, memy i narodziny cyfrowego folkloru" },
+          { time: "07:03", sec: 423, topic: "Jak rozchodziły się pliki i profil twórców żartów" },
+          { time: "11:00", sec: 660, topic: "Przebieg uruchomienia – dźwięk, okna i reakcje systemu" },
+          { time: "16:15", sec: 975, topic: "Granica między żartem a zagrożeniem i higiena klikania" }
+        ],
+        summary: "Analiza fenomenu Watykańczyka jako przykładu prankware, który zamiast szyfrować dane, uderzał w zaskoczenie, dźwięk i natłok okien. W podsumowaniu podkreślono, że dla systemu operacyjnego każdy plik EXE to zestaw instrukcji, więc ostrożność wobec nieznanych załączników i weryfikacja linków pozostają podstawą."
       },
       {
         index: 3,
-        code: "OBC-002",
-        title: 'Win95.CIH "Czarnobyl" - wirus, który niszczył sprzęt | Zainfekowani #2',
-        desc: "Wirus aktywujący się 26 kwietnia, nadpisujący sektory dysku i uszkadzający pamięć Flash BIOS-u płyty głównej.",
-        duration: "16 MIN",
-        src: "audio/zainfekowani-02-cih-czarnobyl.mp3"
+        code: "ODC-003",
+        title: "Virut i Sality - wirusy infekujące pliki, tworzące botnety | Zainfekowani #3",
+        desc: "Polimorficzne wirusy infekujące pliki wykonywalne i multimedialne, stosujące techniki rootkit oraz tworzące botnety.",
+        duration: "17 MIN",
+        src: "audio/zainfekowani-03-virut-sality.mp3",
+        url: "https://www.youtube.com/watch?v=68v-XwlKUqk",
+        toc: [
+          { time: "00:27", sec: 27, topic: "Wstęp i osobiste testy złośliwego oprogramowania" },
+          { time: "05:31", sec: 331, topic: "Sality – ewolucja, polimorfizm, rootkit i sieci P2P" },
+          { time: "08:46", sec: 526, topic: "Virut – skala botnetu, pay-per-install i akcja NASK / CERT Polska" },
+          { time: "11:40", sec: 700, topic: "Dlaczego czyszczenie infekcji plików jest tak trudne" },
+          { time: "12:43", sec: 763, topic: "Kopie zapasowe (lokalne + chmura) i bezpieczne testowanie w izolacji" }
+        ],
+        summary: "Odcinek omawia Sality i Viruta jako wielowarstwowe zagrożenia infekujące pliki, utrudniające działanie zabezpieczeń i budujące botnety. Najważniejsza lekcja to regularne kopie zapasowe (lokalne i w chmurze) oraz testowanie próbek wyłącznie w odizolowanych środowiskach."
       },
       {
         index: 4,
-        code: "OBC-001",
+        code: "ODC-002",
+        title: 'Win95.CIH "Czarnobyl" - wirus, który niszczył sprzęt | Zainfekowani #2',
+        desc: "Wirus aktywujący się 26 kwietnia, nadpisujący sektory dysku i uszkadzający pamięć Flash BIOS-u płyty głównej.",
+        duration: "14 MIN",
+        src: "audio/zainfekowani-02-cih-czarnobyl.mp3",
+        url: "https://www.youtube.com/watch?v=-yyHbs8D_Io",
+        toc: [
+          { time: "00:27", sec: 27, topic: "Koniec lat 90. i różnica między żartem a destrukcją" },
+          { time: "02:03", sec: 123, topic: "Pacjent zero, geneza CIH i zaufane nośniki danych" },
+          { time: "04:58", sec: 298, topic: "Działanie rezydentne – MBR i próba nadpisania pamięci Flash BIOS" },
+          { time: "10:05", sec: 605, topic: "Daty aktywacji i fala zakażeń w 1999 roku" },
+          { time: "10:58", sec: 658, topic: "Od BIOS do UEFI/firmware – aktualna profilaktyka" }
+        ],
+        summary: "Historia wirusa Win95.CIH (Czarnobyl), który łączył zaufane kanały dystrybucji z destrukcją niskopoziomową (MBR oraz pamięć Flash BIOS). Choć współczesne systemy mają silniejsze bariery, ataki na firmware wciąż są groźne, dlatego liczą się aktualizacje i ostrożność wobec nieznanych plików."
+      },
+      {
+        index: 5,
+        code: "ODC-001",
         title: "Wirus - ILOVEYOU - jak jedna wiadomość sparaliżowała świat? | Zainfekowani #1",
         desc: "Robak rozsyłany w załączniku skryptu VBS, który w maju 2000 roku sparaliżował skrzynki pocztowe i sieci na całym świecie.",
-        duration: "14 MIN",
-        src: "audio/zainfekowani-01-iloveyou.mp3"
+        duration: "21 MIN",
+        src: "audio/zainfekowani-01-iloveyou.mp3",
+        url: "https://www.youtube.com/watch?v=wyCsqbHxdQ8",
+        toc: [
+          { time: "00:27", sec: 27, topic: "Maj 2000 roku i wiadomość LOVE-LETTER-FOR-YOU" },
+          { time: "02:20", sec: 140, topic: "Mechanika skryptu VBS, autostart, książka adresowa i nadpisywanie plików" },
+          { time: "06:20", sec: 380, topic: "Efekt domina i paraliż instytucji na świecie" },
+          { time: "10:08", sec: 608, topic: "Śledztwo, luki prawne i konsekwencje dla regulacji" },
+          { time: "13:20", sec: 800, topic: "Co ILOVEYOU zmieniło w socjotechnice i higienie cyfrowej" }
+        ],
+        summary: "Robak ILOVEYOU pokazał, że do globalnego paraliżu nie potrzeba zaawansowanego exploita — wystarczy socjotechnika, zaufanie do znajomego nadawcy i automatyczne rozsyłanie załącznika. Wniosek na dziś to filtrowanie ryzykownych plików, weryfikacja nadawcy oraz nawyk robienia kopii zapasowych."
       }
     ];
 
     const audioRefs = {};
-    let activeEpisodeId = null;
+    const pendingSeek = {};
 
     function formatTime(sec) {
       if (!Number.isFinite(sec) || sec < 0) return "00:00";
       const m = Math.floor(sec / 60);
       const s = Math.floor(sec % 60);
       return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function ensureAudio(ep) {
+      if (audioRefs[ep.index]) return audioRefs[ep.index];
+      const audio = new Audio(ep.src);
+      audio.preload = "metadata";
+      audioRefs[ep.index] = audio;
+
+      audio.addEventListener("timeupdate", () => {
+        const seek = document.getElementById(`seek-${ep.index}`);
+        const cur = document.getElementById(`time-cur-${ep.index}`);
+        if (cur) cur.textContent = formatTime(audio.currentTime);
+        if (seek && audio.duration) seek.value = (audio.currentTime / audio.duration) * 100;
+      });
+
+      audio.addEventListener("loadedmetadata", () => {
+        const tot = document.getElementById(`time-tot-${ep.index}`);
+        if (tot) tot.textContent = formatTime(audio.duration);
+        if (typeof pendingSeek[ep.index] === "number") {
+          const target = Math.min(pendingSeek[ep.index], Math.max(0, audio.duration - 0.1));
+          audio.currentTime = target;
+          delete pendingSeek[ep.index];
+        }
+      });
+
+      audio.addEventListener("error", () => {
+        const note = document.getElementById(`note-${ep.index}`);
+        if (note) note.textContent = `Brak pliku ${ep.src} na serwerze — użyj przycisku YOUTUBE lub wgraj MP3.`;
+      });
+
+      audio.addEventListener("ended", () => updateEpisodeButtons(ep.index, false));
+      return audio;
     }
 
     function renderEpisodes() {
@@ -962,19 +565,31 @@ const EPISODES = [
       EPISODES.forEach((ep) => {
         const card = document.createElement("article");
         card.className = "episode-card";
-        card.id = `ep-card-${ep.index}`;
+        const tocHtml = (ep.toc || [])
+          .map((item) => `<li><button type="button" class="notes-time-btn" onclick="playAt(${ep.index}, ${item.sec})">${escapeHtml(item.time)}</button><span>${escapeHtml(item.topic)}</span></li>`)
+          .join("");
 
         card.innerHTML = `
           <div class="episode-top">
             <div class="episode-code-box">${ep.code}</div>
             <div class="episode-info">
-              <div class="episode-title">${ep.title}</div>
-              <div class="episode-desc">${ep.desc}</div>
+              <div class="episode-title">${escapeHtml(ep.title)}</div>
+              <div class="episode-desc">${escapeHtml(ep.desc)}</div>
               <div class="episode-dur">CZAS: ${ep.duration}</div>
             </div>
-            <button type="button" class="btn-play" id="play-btn-${ep.index}" onclick="toggleEpisode(${ep.index})">
-              ▷ ODTWÓRZ TRANSMISJĘ
-            </button>
+            <div class="episode-actions">
+              <button type="button" class="btn-play" id="play-btn-${ep.index}" onclick="toggleEpisode(${ep.index})">▷ ODTWÓRZ</button>
+              <button type="button" class="btn-mini" onclick="toggleNotes(${ep.index})">NOTATKI</button>
+              <a class="btn-yt" href="${escapeHtml(ep.url)}" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a>
+            </div>
+          </div>
+          <div class="episode-notes" id="notes-${ep.index}">
+            <div class="notes-heading">Spis treści:</div>
+            <ul class="notes-toc">${tocHtml}</ul>
+            <div class="notes-summary">
+              <div class="notes-heading">Skrót najważniejszych treści</div>
+              <p>${escapeHtml(ep.summary || "")}</p>
+            </div>
           </div>
           <div class="episode-player-drawer" id="drawer-${ep.index}">
             <div class="player-controls-row">
@@ -986,59 +601,25 @@ const EPISODES = [
             <div class="player-status-note" id="note-${ep.index}">Ścieżka pliku: ${ep.src}</div>
           </div>
         `;
-
         container.appendChild(card);
-
-        const audio = new Audio(ep.src);
-        audio.preload = "metadata";
-        audioRefs[ep.index] = audio;
-
-        audio.addEventListener("timeupdate", () => {
-          const seek = document.getElementById(`seek-${ep.index}`);
-          const cur = document.getElementById(`time-cur-${ep.index}`);
-          if (cur) cur.textContent = formatTime(audio.currentTime);
-          if (seek && audio.duration) {
-            seek.value = (audio.currentTime / audio.duration) * 100;
-          }
-        });
-
-        audio.addEventListener("loadedmetadata", () => {
-          const tot = document.getElementById(`time-tot-${ep.index}`);
-          if (tot) tot.textContent = formatTime(audio.duration);
-        });
-
-        audio.addEventListener("error", () => {
-          const note = document.getElementById(`note-${ep.index}`);
-          if (note) {
-            note.textContent = `Brak lokalnego pliku ${ep.src} na dysku — umieść plik MP3 w katalogu audio/.`;
-          }
-        });
-
-        audio.addEventListener("ended", () => {
-          updateEpisodeButtons(ep.index, false);
-        });
       });
+    }
+
+    function toggleNotes(epIndex) {
+      document.getElementById(`notes-${epIndex}`)?.classList.toggle("is-open");
     }
 
     function updateEpisodeButtons(epIndex, playing) {
       const mainBtn = document.getElementById(`play-btn-${epIndex}`);
       const miniBtn = document.getElementById(`mini-toggle-${epIndex}`);
       if (mainBtn) {
-        mainBtn.textContent = playing ? "❚❚ PAUZA" : "▷ ODTWÓRZ TRANSMISJĘ";
+        mainBtn.textContent = playing ? "❚❚ PAUZA" : "▷ ODTWÓRZ";
         mainBtn.classList.toggle("is-playing", playing);
       }
-      if (miniBtn) {
-        miniBtn.textContent = playing ? "PAUZA" : "WZNÓW";
-      }
+      if (miniBtn) miniBtn.textContent = playing ? "PAUZA" : "WZNÓW";
     }
 
-    function toggleEpisode(epIndex) {
-      const targetAudio = audioRefs[epIndex];
-      if (!targetAudio) return;
-
-      const drawer = document.getElementById(`drawer-${epIndex}`);
-      if (drawer) drawer.classList.add("is-open");
-
+    function pauseOtherEpisodes(epIndex) {
       Object.keys(audioRefs).forEach((key) => {
         const idx = Number(key);
         if (idx !== epIndex && !audioRefs[idx].paused) {
@@ -1046,55 +627,72 @@ const EPISODES = [
           updateEpisodeButtons(idx, false);
         }
       });
+    }
+
+    function playAt(epIndex, seconds) {
+      const ep = EPISODES.find((e) => e.index === epIndex);
+      if (!ep) return;
+      const audio = ensureAudio(ep);
+      document.getElementById(`drawer-${epIndex}`)?.classList.add("is-open");
+      pauseOtherEpisodes(epIndex);
+
+      const targetSec = Number(seconds) || 0;
+      const curEl = document.getElementById(`time-cur-${epIndex}`);
+      if (curEl) curEl.textContent = formatTime(targetSec);
+
+      if (audio.readyState >= 1 && Number.isFinite(audio.duration)) {
+        audio.currentTime = Math.min(targetSec, Math.max(0, audio.duration - 0.1));
+      } else {
+        pendingSeek[epIndex] = targetSec;
+        try { audio.currentTime = targetSec; } catch (_) {}
+      }
+
+      audio.play().then(() => {
+        updateEpisodeButtons(epIndex, true);
+        appendTerminal(`Skok do ${formatTime(targetSec)} w ${ep.code}`);
+      }).catch(() => {
+        updateEpisodeButtons(epIndex, false);
+        appendTerminal(`Nie udało się uruchomić ${ep.src} od ${formatTime(targetSec)}.`);
+      });
+    }
+
+    function toggleEpisode(epIndex) {
+      const ep = EPISODES.find((e) => e.index === epIndex);
+      if (!ep) return;
+      const targetAudio = ensureAudio(ep);
+      document.getElementById(`drawer-${epIndex}`)?.classList.add("is-open");
+      pauseOtherEpisodes(epIndex);
 
       if (targetAudio.paused) {
-        activeEpisodeId = epIndex;
-        const promise = targetAudio.play();
-        if (promise && typeof promise.then === "function") {
-          promise
-            .then(() => {
-              updateEpisodeButtons(epIndex, true);
-              appendTerminal(`Odtwarzanie transmisji: ${EPISODES.find((e) => e.index === epIndex).title}`);
-            })
-            .catch(() => {
-              updateEpisodeButtons(epIndex, false);
-              appendTerminal(`Nie udało się uruchomić pliku ${EPISODES.find((e) => e.index === epIndex).src}.`);
-            });
-        }
+        targetAudio.play().then(() => {
+          updateEpisodeButtons(epIndex, true);
+          appendTerminal(`Odtwarzanie: ${ep.code}`);
+        }).catch(() => {
+          updateEpisodeButtons(epIndex, false);
+          appendTerminal(`Nie udało się uruchomić ${ep.src}.`);
+        });
       } else {
         targetAudio.pause();
         updateEpisodeButtons(epIndex, false);
-        appendTerminal("Transmisja wstrzymana.");
       }
     }
 
     function seekEpisode(epIndex, val) {
       const audio = audioRefs[epIndex];
-      if (audio && audio.duration) {
-        audio.currentTime = (Number(val) / 100) * audio.duration;
-      }
+      if (audio && audio.duration) audio.currentTime = (Number(val) / 100) * audio.duration;
     }
 
     function switchTab(tabName) {
-      const mainView = document.getElementById("mainView");
-      const contactView = document.getElementById("contactView");
-      const tabMain = document.getElementById("tabMain");
-      const tabContact = document.getElementById("tabContact");
-
       const isContact = tabName === "contact";
-      mainView.classList.toggle("is-hidden", isContact);
-      contactView.classList.toggle("is-visible", isContact);
-      tabMain.classList.toggle("is-active", !isContact);
-      tabContact.classList.toggle("is-active", isContact);
-
-      if (isContact) {
-        renderSavedMessages();
-      }
+      document.getElementById("mainView").classList.toggle("is-hidden", isContact);
+      document.getElementById("contactView").classList.toggle("is-visible", isContact);
+      document.getElementById("tabMain").classList.toggle("is-active", !isContact);
+      document.getElementById("tabContact").classList.toggle("is-active", isContact);
+      if (isContact) renderSavedMessages();
     }
 
     function appendTerminal(text, isCmd = false) {
       const screen = document.getElementById("terminalOutput");
-      if (!screen) return;
       const line = document.createElement("div");
       if (isCmd) line.className = "terminal-line-cmd";
       line.textContent = text;
@@ -1106,34 +704,26 @@ const EPISODES = [
       const cmd = rawCmd.trim();
       if (!cmd) return;
       appendTerminal(`$ ${cmd}`, true);
-
       const parts = cmd.toLowerCase().split(/\s+/);
       const base = parts[0];
 
       if (base === "help") {
-        appendTerminal("Dostępne komendy: help, odcinki, play [1-3], stop, kontakt, clear");
+        appendTerminal("Dostępne komendy: help, odcinki, play [1-5], stop, kontakt, clear");
       } else if (base === "odcinki") {
-        EPISODES.forEach((ep) => {
-          appendTerminal(`[${ep.index}] ${ep.code} — ${ep.title} (${ep.duration})`);
-        });
+        EPISODES.forEach((ep) => appendTerminal(`[${ep.index}] ${ep.code} — ${ep.title} (${ep.duration})`));
       } else if (base === "play") {
         const idx = Number(parts[1]) || 1;
-        if (audioRefs[idx]) {
-          toggleEpisode(idx);
-        } else {
-          appendTerminal("Wybierz numer odcinka: 1, 2 lub 3.");
-        }
+        if (EPISODES.some((e) => e.index === idx)) toggleEpisode(idx);
+        else appendTerminal("Wybierz numer odcinka: 1–5.");
       } else if (base === "stop") {
         Object.keys(audioRefs).forEach((k) => {
           audioRefs[k].pause();
           audioRefs[k].currentTime = 0;
           updateEpisodeButtons(Number(k), false);
         });
-        activeEpisodeId = null;
         appendTerminal("Wszystkie transmisje zatrzymane.");
       } else if (base === "kontakt") {
         switchTab("contact");
-        appendTerminal("Przełączono do widoku kontaktu.");
       } else if (base === "clear") {
         document.getElementById("terminalOutput").innerHTML = "";
       } else {
@@ -1144,53 +734,27 @@ const EPISODES = [
     function handleTerminalSubmit(event) {
       event.preventDefault();
       const input = document.getElementById("terminalInput");
-      if (!input) return;
       executeCommand(input.value);
       input.value = "";
     }
 
-    function runQuickCmd(cmd) {
-      executeCommand(cmd);
-    }
+    function runQuickCmd(cmd) { executeCommand(cmd); }
 
     const STORAGE_KEY = "zainfekowani_bufor_wiadomosci";
-
     function loadMessages() {
-      try {
-        return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
-      } catch (_) {
-        return [];
-      }
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"); } catch (_) { return []; }
     }
 
     function renderSavedMessages() {
       const list = document.getElementById("savedMessagesList");
-      if (!list) return;
       const items = loadMessages();
       if (!items.length) {
-        list.innerHTML = '<div class="about-placeholder">Brak zapisanych wiadomości w buforze.</div>';
+        list.innerHTML = '<div class="saved-msg-item">Brak zapisanych wiadomości w buforze.</div>';
         return;
       }
-      list.innerHTML = items
-        .slice()
-        .reverse()
-        .map(
-          (m) => `
-          <div class="saved-msg-item">
-            <div><strong>${escapeHtml(m.name)}</strong> &lt;${escapeHtml(m.email)}&gt;</div>
-            <div style="margin-top:4px;color:#b4ffd0;">${escapeHtml(m.msg)}</div>
-          </div>
-        `
-        )
-        .join("");
-    }
-
-    function escapeHtml(str) {
-      return String(str)
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
+      list.innerHTML = items.slice().reverse().map((m) =>
+        `<div class="saved-msg-item"><strong>${escapeHtml(m.name)}</strong> &lt;${escapeHtml(m.email)}&gt;<div style="margin-top:4px;">${escapeHtml(m.msg)}</div></div>`
+      ).join("");
     }
 
     function handleContactSubmit(event) {
@@ -1199,58 +763,41 @@ const EPISODES = [
       const email = document.getElementById("senderEmail").value.trim();
       const msg = document.getElementById("senderMsg").value.trim();
       if (!name || !email || !msg) return;
-
       const items = loadMessages();
       items.push({ name, email, msg, ts: Date.now() });
       localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
-
       event.target.reset();
       renderSavedMessages();
-      appendTerminal(`Wiadomość od ${name} zapisana w lokalnym buforze.`);
+      appendTerminal(`Wiadomość od ${name} zapisana w buforze.`);
     }
+
+    function openPrivacyModal() { document.getElementById("privacyModal").classList.add("is-open"); }
+    function closePrivacyModal() { document.getElementById("privacyModal").classList.remove("is-open"); }
 
     function startWelcomeTypewriter() {
       const el = document.getElementById("welcomeTypewriter");
       if (!el) return;
-
       const prefix = "> Witaj, Wędrowcze... Znaleziony sygnał. Podcast ";
       const brand = "ZAINFEKOWANI";
       const suffix = " – nadaje z miejsca, w którym cisza brzmi najgłośniej.";
       const fullText = prefix + brand + suffix;
-
       let pos = 0;
-      el.innerHTML = '<span class="block-cursor"></span>';
 
       function step() {
         pos += 1;
         const current = fullText.slice(0, pos);
         let html = "";
-
         if (current.length <= prefix.length) {
           html = escapeHtml(current);
         } else if (current.length <= prefix.length + brand.length) {
-          html =
-            escapeHtml(prefix) +
-            '<span class="welcome-highlight">' +
-            escapeHtml(current.slice(prefix.length)) +
-            "</span>";
+          html = escapeHtml(prefix) + '<span class="welcome-highlight">' + escapeHtml(current.slice(prefix.length)) + "</span>";
         } else {
-          html =
-            escapeHtml(prefix) +
-            '<span class="welcome-highlight">' +
-            escapeHtml(brand) +
-            "</span>" +
-            escapeHtml(current.slice(prefix.length + brand.length));
+          html = escapeHtml(prefix) + '<span class="welcome-highlight">' + escapeHtml(brand) + "</span>" + escapeHtml(current.slice(prefix.length + brand.length));
         }
-
         el.innerHTML = html + '<span class="block-cursor"></span>';
-
-        if (pos < fullText.length) {
-          setTimeout(step, 28);
-        }
+        if (pos < fullText.length) setTimeout(step, 24);
       }
-
-      setTimeout(step, 180);
+      step();
     }
 
     renderEpisodes();
@@ -1258,8 +805,3 @@ const EPISODES = [
   </script>
 </body>
 </html>
-
-
-
-
-
